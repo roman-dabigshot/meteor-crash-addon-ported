@@ -109,7 +109,7 @@ public class MessageLagger extends Module {
         PlayerEntity player = players.get(new Random().nextInt(players.size()));
         String message = generateLagMessage();
 
-         ChatUtils.sendPlayerMsg("/msg " + player.getGameProfile().getName() + " " + message);
+         ChatUtils.sendPlayerMsg("/msg " + player.getGameProfile().name() + " " + message);
     }
 
     private String generateLagMessage() {
